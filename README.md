@@ -10,7 +10,9 @@ The pressure transducer is fairly simple to program and setup, as it is basicall
 
 It is recommended to use tefflon tape to seal the spark plug non fouler to the threads of the pressure transducer to ensure good sealing.
 
-To test, compression, upload the code to the arduino IDE and it will await for a PSI reading (waiting for engine crank)
+To test, compression, upload the code to the arduino IDE and it will await for a PSI reading (waiting for engine crank).
+
+ALWAYS MAKE SURE THE ENGINE IS WARMED UP. COLD COMPRESSION NUMBERS WILL NOT GIVE YOU ANYTHING.
 
 Remove the trailing (top) spark plugs and thread in the pressure transducer. 
 
