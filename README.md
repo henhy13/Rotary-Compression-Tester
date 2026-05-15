@@ -1,30 +1,34 @@
 # Rotary-Compression-Tester
 
-This was made using an Arudino Nano, 200psi Pressure Transducer as well as hardware to fit it in the spark plugs socket.
+Hardware Used:
+Arudino Nano
+200psi Pressure Transducer 
+14 mm Spark Plug Non Fouler (long reach + gasket seat recommended)
 
-Any arduino board with analog pin support and atmega328p microcontroller would suffice.
+Introduction:
 
-Instructions:
-
-The pressure transducer is fairly simple to program and setup, as it is basically a potentiometer. There three wires on the transducer, GND, VCC (5V), and the analog output. Make sure the wires are long enough to reach out of the engine bay to your laptop / device.
+The pressure transducer is fairly simple to program and setup, as it is basically a potentiometer. 
+There three wires on the transducer, GND, VCC (5V), and the analog output. Make sure the wires are long enough to reach out of the engine bay to your laptop / device.
 
 It is recommended to use tefflon tape to seal the spark plug non fouler to the threads of the pressure transducer to ensure good sealing.
 
-To test, compression, upload the code to the arduino IDE and it will await for a PSI reading (waiting for engine crank).
+Is it heavily recommended that compression is tested on a warm engine. 
 
-ALWAYS MAKE SURE THE ENGINE IS WARMED UP. COLD COMPRESSION NUMBERS WILL NOT GIVE YOU ANYTHING.
+Instructions:
 
 Remove the trailing (top) spark plugs and thread in the pressure transducer. 
 
-Remove the EGI (30A) fuse in the long black fuse box on the side where the spark plugs are located. Usually the drivers side of passenger side in a RHD. This prevents fuel from flooding the housings.
+Remove the EGI (30A) fuse in the long black fuse box on the side where the spark plugs are located. This prevents fuel from flooding the housings.
 
-Make sure your foot is fully on the throttle, pedal the metal when cranking.
+Make sure your foot is fully on the throttle when cranking.
 
-Crank for about 5-10 seconds to get a consistent reading.
+Upload the code to the arduino IDE and it will await for a PSI reading.
+
+Crank for about 5-10 seconds to get a consistent reading @250 RPM.
 
 On the serial monitor of the IDE will display PSI readings for each three rotor faces. 
 
-Here is what I got: I suspect a minor coolant seal failure in my front rotor housing. uh oh
+The results of my run: Everything seems healthy.
 
 <img width="659" height="391" alt="image" src="https://github.com/user-attachments/assets/a8cb901b-1438-4419-bb85-ba346725e020" />
 
